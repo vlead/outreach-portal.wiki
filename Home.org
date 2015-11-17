@@ -85,7 +85,7 @@ Following is the list of current REST APIs provided by outreach portal:
 | *name* | Specifies the name of role. *Example Value:*  Admin     |
 |--------+---------------------------------------------------------|
 
-- *GET* - 
+- *GET* 
  + Example Request
   #+BEGIN_EXAMPLE
    /roles/1 
@@ -156,7 +156,7 @@ Following is the list of current REST APIs provided by outreach portal:
 | *id*   | Indicates a unique id assigned to the role |
 |--------+--------------------------------------------|
 
-- *GET* -
+- *GET* 
  + Example Request
    #+BEGIN_SRC
    /roles?name=OC
@@ -230,7 +230,7 @@ Following is the list of current REST APIs provided by outreach portal:
 | *role*  | Indicates the role of the user. *Example Value:*  Admin, OC, NC |
 |---------+-----------------------------------------------------------------|
 
-- *GET* - 
+- *GET* 
  + Example Request
   #+BEGIN_EXAMPLE
    /users/1 
@@ -292,7 +292,7 @@ Following is the list of current REST APIs provided by outreach portal:
 |---------+-----------------------------------------------------------------|
 | *role*  | Indicates the role of the user. *Example Value:*  Admin, OC, NC |
 |---------+-----------------------------------------------------------------|
-- *GET* -
+- *GET* 
  + Example Request
    #+BEGIN_SRC
    /users/4?fields=name,email
@@ -395,7 +395,7 @@ Sheet"}, {"path": "/outreach-portal/workshop-docs/admin", "id": 2, "name":
 |--------+------------------------------------------------------------------------------------------------------------|
 
 
-- *GET* - 
+- *GET* 
  + Example Request
   #+BEGIN_EXAMPLE
    /workshop_documents/1 
@@ -447,7 +447,7 @@ Sheet"}, {"path": "/outreach-portal/workshop-docs/admin", "id": 2, "name":
 | *path* | Specifies the path of workshop_document. *Example Value:* /outreach-portal/workshop-docs/admin             |
 |--------+------------------------------------------------------------------------------------------------------------|
 
-- *GET* -
+- *GET* 
  + Example Request
    #+BEGIN_SRC
    /workshop_documents/2?fields=name,path
@@ -473,7 +473,7 @@ Sheet"}, {"path": "/outreach-portal/workshop-docs/admin", "id": 2, "name":
 | *path* | Specifies the path of workshop_document. *Example Value:* /outreach-portal/workshop-docs/admin             |
 |--------+------------------------------------------------------------------------------------------------------------|
 
-- *GET* -
+- *GET* 
  + Example Request
    #+BEGIN_SRC
    /workshop_documents?name=Attendance Sheet
