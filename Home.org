@@ -329,7 +329,7 @@ Following is the list of current REST APIs provided by outreach portal:
 - *GET* -
  + Example Request
    #+BEGIN_SRC
-   /roles?name=John&email=john@gmail.com
+   /users?name=John&email=john@gmail.com
    #+END_SRC
  
  + Example Result
