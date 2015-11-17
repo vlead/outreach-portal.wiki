@@ -461,4 +461,26 @@ Sheet"}, {"path": "/outreach-portal/workshop-docs/admin", "id": 2, "name":
   "path": "/outreach-portal/workshop-docs/admin"
 }
    #+END_SRC
+**** /workshop_documents?query_param1=val1&query_param2=val2&..query_paramn=valn
+- Parameters
+|--------+------------------------------------------------------------------------------------------------------------|
+| *Name* | *Description*                                                                                              |
+|--------+------------------------------------------------------------------------------------------------------------|
+| *id*   | Indicates the unique id of the workshop_document. *Example Value:* 2                                       |
+|--------+------------------------------------------------------------------------------------------------------------|
+| *name* | Specifies the name of workshop_document. *Example Value:*  Attendance Sheet, Feedback Form, College Report |
+|--------+------------------------------------------------------------------------------------------------------------|
+| *path* | Specifies the path of workshop_document. *Example Value:* /outreach-portal/workshop-docs/admin             |
+|--------+------------------------------------------------------------------------------------------------------------|
+
+- *GET* -
+ + Example Request
+   #+BEGIN_SRC
+   /workshop_documents?name=Attendance Sheet
+   #+END_SRC
+ 
+ + Example Result
+   #+BEGIN_SRC
+[{"path": "/outreach-portal/workshop-docs/admin", "id": 1, "name": "Attendance Sheet"}]
+   #+END_SRC
 
