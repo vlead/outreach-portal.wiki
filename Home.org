@@ -259,7 +259,7 @@ Following is the list of current REST APIs provided by outreach portal:
 
  + Example Result
    #+BEGIN_SRC
-
+{
   "created": "2015-11-17T09:31:29", 
   "email": "john@gmil.com", 
   "id": 1, 
